@@ -10,11 +10,11 @@ Assess production readiness with rigorous code review, focused fixes, and repeat
 
 ## Workflow
 
-1. Review with `thermo-nuclear-code-quality-review`.
-2. Fix actionable findings with `ponytail` and `lean-code`.
-3. Re-review the fixes for resolution and regressions.
-4. Commit the reviewed fixes and open or update sensible PRs, following repository workflow and authorization requirements.
-5. Repeat the review-fix-commit-PR cycle until no actionable findings remain. Defer user-blocked issues and report what is needed.
+1. Check the branch, worktree, and staged/unstaged changes. Inspect relevant open PRs and their diffs, including combinations of PRs. Do not duplicate issues they already address; mark PR overlap blocked if it cannot be verified.
+2. Review remaining issues with `thermo-nuclear-code-quality-review`.
+3. Fix actionable findings with `ponytail` and `lean-code`, then re-review.
+4. Commit reviewed fixes and open or update sensible PRs, following repository workflow and authorization requirements.
+5. Repeat the state-check, review, fix, re-review, and commit/PR cycle until no actionable issues remain. Defer user-blocked issues and report what is needed.
 
 ## Structure
 
