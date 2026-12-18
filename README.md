@@ -34,6 +34,7 @@ npx skills add definite-d/agent-skills -l
 | ---- | ---- |
 | [`amnesia`](./skills/amnesia/) | Make long autonomous work survive context-window wipes by externalizing agent state to disk (PROMPT.md / PLAN.md / HISTORY.md). |
 | [`atomic-commits`](./skills/atomic-commits/) | Create atomic, logically-grouped commits from uncommitted changes using dependency-aware analysis and ordering. |
+| [`blank-slate`](./skills/blank-slate/) | Answer from model weights alone, dropping tools, skills, and context. |
 | [`changelog`](./skills/changelog/) | Write Keep a Changelog / SemVer compliant changelogs from scratch or from git history and existing records. |
 | [`granular-git`](./skills/granular-git/) | Character-precise, non-destructive Git commits via Git's plumbing layer. |
 | [`lean-code`](./skills/lean-code/) | Keep code lean by catching AI slop: over-engineering, defensive-programming overload, chat-oriented comments, and unnecessary tests. |
